@@ -1,0 +1,16 @@
+# Local Apps Script deployment / authentication settings
+.clasp.json
+.clasprc.json
+.env
+.env.*
+!.env.example
+# Local data and exports
+*.ics
+*.csv
+*.xlsx
+private/
+data/
+screenshots/private/
+# OS and tooling
+.DS_Store
+node_modules/
