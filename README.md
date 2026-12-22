@@ -76,6 +76,8 @@ Imported schedules may contain private information. Use fictitious data in scree
 
 ## Verification
 
+Run `node scripts/check-syntax.cjs` from the repository root to check the Apps Script source and the JavaScript embedded in the HTML without accessing Google Calendar.
+
 The backend and the JavaScript embedded in the HTML passed a local JavaScript syntax check. A local Chromium preview at 414 × 900 pixels covered the roster, exchange history, monthly summary, pay estimate and preferences. The sample roster contained 15 entries totaling 142 hours, split into 82 daytime and 60 nighttime hours. End-to-end testing against Google Apps Script and a test calendar is still required for this repository snapshot.
 
 ## Status
