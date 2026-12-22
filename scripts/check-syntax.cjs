@@ -1,0 +1,10 @@
+const fs = require('node:fs');
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+new vm.Script(fs.readFileSync('src/Code.gs', 'utf8'));
+const html = fs.readFileSync('src/Turnos.html', 'utf8');
+const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)].filter(m => !/\bsrc\s*=/i.test(m[1]) && !/\btype\s*=\s*["'](?:application\/json|module)/i.test(m[1]) && m[2].trim());
+assert(scripts.length > 0, 'No inline scripts found');
+for (const m of scripts) new vm.Script(m[2]);
+JSON.parse(fs.readFileSync('src/appsscript.json', 'utf8'));
+console.log('Syntax and manifest checks passed; no Google services contacted.');
