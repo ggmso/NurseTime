@@ -4,6 +4,24 @@ A mobile-first web application for managing rotating nursing shifts and shift ex
 
 NurseTime was developed to simplify a practical scheduling workflow: maintaining a monthly roster, recording shift changes and keeping track of exchanges without repeatedly copying calendar events or maintaining a separate manual history.
 
+## Mobile preview
+
+These dark-mode screenshots use a fictional March 2027 roster, two sample exchanges and illustrative pay settings. They were rendered locally from the repository interface with Google services disconnected.
+
+| Monthly roster | Shift exchanges | Hours summary |
+| --- | --- | --- |
+| ![Monthly roster with single and combined shifts](docs/screenshots/cal.png) | ![Two exchanges with different registration states](docs/screenshots/swap.png) | ![Monthly totals and day and night hours](docs/screenshots/stats.png) |
+
+<details>
+<summary>Estimated pay and theme settings</summary>
+
+<p>
+  <img src="docs/screenshots/pay.png" width="300" alt="Fictional April gross pay estimate with March supplements">
+  <img src="docs/screenshots/prefs.png" width="300" alt="Dark mode and customizable shift colors">
+</p>
+
+</details>
+
 ## Features
 
 - Monthly calendar view with morning (M), afternoon (T), night (N) and combined shifts (MT, TN).
@@ -58,7 +76,7 @@ Imported schedules may contain private information. Use fictitious data in scree
 
 ## Verification
 
-The backend and the JavaScript embedded in the HTML passed a local JavaScript syntax check. End-to-end testing against Google Apps Script and a test calendar is still required for this repository snapshot.
+The backend and the JavaScript embedded in the HTML passed a local JavaScript syntax check. A local Chromium preview at 414 × 900 pixels covered the roster, exchange history, monthly summary, pay estimate and preferences. The sample roster contained 15 entries totaling 142 hours, split into 82 daytime and 60 nighttime hours. End-to-end testing against Google Apps Script and a test calendar is still required for this repository snapshot.
 
 ## Status
 
